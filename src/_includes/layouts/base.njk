@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ pageTitle }}</title>
+    <link rel="canonical" href="{{ site.url }}{{ page.url | enc }}">
+    <meta name="description" content="{{ pageDescription }}">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ site.url }}{{ page.url | enc }}">
+    <meta property="og:title" content="{{ pageTitle }}">
+    <meta property="og:description" content="{{ pageDescription }}">
+    <meta property="og:image" content="{{ site.url }}{{ (pageImage or site.logo) | media }}">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="{{ site.url }}{{ page.url | enc }}">
+    <meta name="twitter:title" content="{{ pageTitle }}">
+    <meta name="twitter:description" content="{{ pageDescription }}">
+    <meta name="twitter:image" content="{{ site.url }}{{ (pageImage or site.logo) | media }}">
+
+    <link rel="stylesheet" href="/assets/css/styles.min.css">
+    <link rel="icon" href="{{ site.logo }}">
+{%- if preloadImage %}
+    <link rel="preload" as="image" href="{{ preloadImage | media }}" fetchpriority="high">
+{%- endif %}
+
+    {% set ldData = { "@context": "https://schema.org", "@type": (ldType or "WebPage"), "name": pageTitle, "url": site.url + (page.url | enc), "description": pageDescription, "author": { "@type": "Person", "name": site.nombre, "url": site.url + "/" } } -%}
+    <script type="application/ld+json">{{ ldData | ld | safe }}</script>
+</head>
+<body{% if bodyClass %} class="{{ bodyClass }}"{% endif %}>
+{%- if srOnlyTitle %}
+<h1 class="sr-only">{{ srOnlyTitle }}</h1>
+{%- endif %}
+
+{% include "partials/nav.njk" %}
+
+{{ content | safe }}
+{%- for src in scripts %}
+<script src="{{ src }}"></script>
+{%- endfor %}
+</body>
+</html>

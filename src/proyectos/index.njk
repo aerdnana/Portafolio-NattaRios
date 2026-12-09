@@ -1,0 +1,18 @@
+---
+layout: layouts/base.njk
+permalink: /proyectos/index.html
+activeNav: proyectos
+bodyClass: info-body project-menu-body
+pageTitle: Proyectos — Renatta Ríos
+pageDescription: Explora los proyectos de fotografía, diseño gráfico y comunicación audiovisual de Renatta Ríos.
+srOnlyTitle: Proyectos — Renatta Ríos
+scripts:
+  - /assets/js/hover.min.js
+---
+<main class="project">
+    <div class="project-items">
+{%- for c in categorias | sort(false, false, "orden") %}
+        <a href="{{ c.url }}" class="project-link" data-img="{{ c.menu_imagen | media }}"{% if c.menu_inicio is defined %} data-start="{{ c.menu_inicio }}"{% endif %}{% if c.menu_fin is defined %} data-end="{{ c.menu_fin }}"{% endif %}>{{ c.titulo }}</a>
+{%- endfor %}
+    </div>
+</main>

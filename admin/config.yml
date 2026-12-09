@@ -1,0 +1,177 @@
+# Configuración del administrador (Decap CMS) — https://decapcms.org/docs/configuration-options/
+backend:
+  name: github
+  repo: aerdnana/Portafolio-NattaRios
+  branch: main
+  # Dirección del servicio que permite iniciar sesión con GitHub (ver docs/ADMIN.md, paso 2).
+  # Reemplaza este valor por la URL de tu Cloudflare Worker.
+  base_url: https://REEMPLAZAR.workers.dev
+  commit_messages:
+    create: "Admin: nuevo {{collection}} «{{slug}}»"
+    update: "Admin: actualiza {{collection}} «{{slug}}»"
+    delete: "Admin: elimina {{collection}} «{{slug}}»"
+    uploadMedia: "Admin: sube archivo «{{path}}»"
+    deleteMedia: "Admin: elimina archivo «{{path}}»"
+
+# Solo se usa al abrir /admin/ en tu computadora (npm run dev + npx decap-server). No afecta al sitio publicado.
+local_backend: true
+
+locale: es
+site_url: https://renattarios.com
+display_url: https://renattarios.com
+logo_url: /assets/img/logos/Logo.png
+publish_mode: simple
+
+media_folder: assets/img/uploads
+public_folder: /assets/img/uploads
+
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: "-"
+
+collections:
+  # ------------------------------------------------------------------ Proyectos
+  - name: proyectos
+    label: Proyectos
+    label_singular: Proyecto
+    description: Cada proyecto tiene su propia página con galería. Aparecen en la lista de su categoría.
+    folder: src/content/proyectos
+    extension: md
+    format: frontmatter
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    identifier_field: title
+    summary: "{{title}} · {{categoria}}"
+    sortable_fields: [title, orden, categoria]
+    view_groups:
+      - label: Categoría
+        field: categoria
+    fields:
+      - { label: Título, name: title, widget: string, hint: "Es el título grande de la página del proyecto." }
+      - label: Categoría
+        name: categoria
+        widget: select
+        options:
+          - { label: Fotografía, value: fotografia }
+          - { label: Visuales, value: visuales }
+          - { label: Diseño gráfico, value: diseno }
+      - { label: Orden en la lista, name: orden, widget: number, value_type: int, min: 1, default: 1, hint: "1 = aparece primero en la lista de su categoría." }
+      - { label: Etiqueta, name: tipo, widget: string, required: false, hint: "Texto pequeño junto al título en la lista. Ej: Personal, Sesión de fotos, Concepto." }
+      - { label: Título en la lista, name: titulo_lista, widget: string, required: false, hint: "Solo si debe ser distinto al título de la página." }
+      - { label: Descripción, name: descripcion, widget: text, hint: "Separa párrafos con una línea en blanco. El primer párrafo se usa también para Google." }
+      - { label: Créditos, name: creditos, widget: text, required: false, hint: "Un crédito por línea. Ej: Iluminación: Nombre Apellido" }
+      - { label: Portada de la lista, name: portada, widget: file, hint: "Foto o video que se ve al pasar el mouse sobre el proyecto en la lista." }
+      - label: Galería
+        name: galeria
+        widget: list
+        typeKey: tipo
+        label_singular: elemento
+        hint: "Se muestran en este orden. Arrastra para reordenar."
+        types:
+          - label: Foto
+            name: imagen
+            widget: object
+            summary: "Foto · {{fields.src}}"
+            fields:
+              - { label: Foto, name: src, widget: image }
+              - { label: Texto alternativo, name: alt, widget: string, required: false, hint: "Describe la foto (accesibilidad y Google). Si lo dejas vacío se genera uno." }
+          - label: Video (archivo)
+            name: video
+            widget: object
+            summary: "Video · {{fields.src}}"
+            fields:
+              - { label: Archivo de video (.mp4), name: src, widget: file, hint: "Para videos pesados (más de 25 MB) es mejor subirlos a YouTube y usar «Video de YouTube»." }
+              - label: Cómo se reproduce
+                name: modo
+                widget: select
+                default: autoplay
+                options:
+                  - { label: Solo, sin sonido y en bucle, value: autoplay }
+                  - { label: Con controles (play / pausa / sonido), value: controles }
+                  - { label: Solo y también con controles, value: autoplay_controles }
+              - { label: No repetir en bucle, name: sin_bucle, widget: boolean, default: false, required: false }
+              - { label: Subtítulo, name: subtitulo, widget: string, required: false }
+              - label: Tamaño
+                name: distribucion
+                widget: select
+                default: normal
+                required: false
+                options:
+                  - { label: Normal, value: normal }
+                  - { label: Ocupa todo el ancho, value: completo }
+                  - { label: Angosto (400 px), value: angosto }
+          - label: Video de YouTube
+            name: youtube
+            widget: object
+            summary: "YouTube · {{fields.titulo}}"
+            fields:
+              - { label: Enlace o ID del video, name: id, widget: string, hint: "Pega el enlace de YouTube (https://youtu.be/...)." }
+              - { label: Título del video, name: titulo, widget: string, hint: "Descripción corta (accesibilidad)." }
+              - { label: Subtítulo, name: subtitulo, widget: string, required: false }
+              - label: Tamaño
+                name: distribucion
+                widget: select
+                default: normal
+                required: false
+                options:
+                  - { label: Normal, value: normal }
+                  - { label: Ocupa todo el ancho, value: completo }
+                  - { label: Angosto (400 px), value: angosto }
+      - label: Columnas de la galería
+        name: columnas
+        widget: select
+        default: auto
+        options:
+          - { label: Automático, value: auto }
+          - { label: 2 columnas, value: "2" }
+          - { label: 3 columnas, value: "3" }
+      - { label: Publicado, name: publicado, widget: boolean, default: true, hint: "Desmárcalo para ocultar el proyecto sin borrarlo." }
+      - { label: Dirección web (avanzado), name: ruta, widget: string, required: false, hint: "Déjalo vacío en proyectos nuevos: se crea sola a partir del título. No lo cambies en proyectos existentes (cambiaría el enlace)." }
+      - label: SEO (Google y redes)
+        name: seo
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { label: Título para Google, name: titulo, widget: string, required: false }
+          - { label: Descripción para Google, name: descripcion, widget: text, required: false }
+          - { label: Imagen al compartir, name: imagen, widget: image, required: false }
+
+  # ------------------------------------------------------------------ Páginas
+  - name: paginas
+    label: Páginas
+    files:
+      - label: Inicio (carrusel principal)
+        name: inicio
+        file: src/_data/inicio.json
+        fields:
+          - label: Fotos y videos del carrusel
+            name: hero
+            widget: list
+            typeKey: tipo
+            label_singular: elemento
+            hint: "Se alternan cada 4 segundos, en este orden."
+            types:
+              - label: Foto
+                name: imagen
+                widget: object
+                summary: "Foto · {{fields.src}}"
+                fields:
+                  - { label: Foto, name: src, widget: image }
+              - label: Video
+                name: video
+                widget: object
+                summary: "Video · {{fields.src}}"
+                fields:
+                  - { label: Video (.mp4), name: src, widget: file }
+          - { label: Logo del gato, name: logo, widget: image }
+          - { label: Texto alternativo del logo, name: logo_alt, widget: string }
+      - label: Info (sobre mí)
+        name: info
+        file: src/_data/info.json
+        fields:
+          - { label: Texto, name: texto, widget: text, hint: "Separa párrafos con una línea en blanco." }
+          - { label: Instagram (enlace completo), name: instagram, widget: string }
+          - { label: Correo, name: correo, widget: string }

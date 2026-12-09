@@ -1,0 +1,38 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: categorias
+  size: 1
+  alias: cat
+permalink: "{{ cat.url }}index.html"
+activeNav: proyectos
+bodyClass: info-body
+scripts:
+  - /assets/js/category-preview.min.js
+eleventyComputed:
+  pageTitle: "{{ cat.seo_titulo }}"
+  pageDescription: "{{ cat.seo_descripcion }}"
+  pageImage: "{{ cat.og_imagen }}"
+---
+<main class="project-list-page">
+    <header class="category-heading">
+        <h1>{{ cat.titulo }}</h1>
+    </header>
+
+    <section class="work-index" aria-label="{{ cat.aria }}">
+        <div class="work-list">
+{%- for p in collections.proyectosPorCategoria[cat.id] %}
+            <a class="work-item" href="{{ p.url | enc }}" data-preview="{{ p.data.portada | media }}">
+                <span class="work-title">{{ p.data.titulo_lista or p.data.title }}</span>
+{%- if p.data.tipo %}
+                <span class="work-meta">{{ p.data.tipo }}</span>
+{%- endif %}
+            </a>
+{%- endfor %}
+        </div>
+
+        <aside class="work-preview" aria-hidden="true">
+            <div class="work-preview-frame"></div>
+        </aside>
+    </section>
+</main>

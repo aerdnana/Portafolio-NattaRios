@@ -1,0 +1,13 @@
+<nav class="navbar">
+    <div class="nav-logo">
+        <a href="/">
+            <strong>Renatta Rios</strong>
+        </a>
+    </div>
+    <ul class="nav-links">
+        <li><a href="/"{% if activeNav == "inicio" %} class="active"{% endif %}>inicio</a></li>
+        <li><a href="/proyectos/"{% if activeNav == "proyectos" %} class="active"{% endif %}>proyectos</a></li>
+        <li><a href="/Info/"{% if activeNav == "info" %} class="active"{% endif %}>info</a></li>
+    </ul>
+    <div class="nav-spacer"></div>
+</nav>

@@ -1,0 +1,56 @@
+---
+layout: layouts/base.njk
+---
+{%- macro videoTag(m) -%}
+<video class="gallery-video" {{ "autoplay muted " if m.modo != "controles" }}{{ "loop " if not m.sin_bucle }}playsinline {{ "controls " if m.modo != "autoplay" }}preload="metadata"{{ ' style="max-width: 100%;"' | safe if m.distribucion == "angosto" }}>
+                <source src="{{ m.src | media }}" type="video/mp4">
+            </video>
+{%- endmacro -%}
+{%- macro youtubeTag(m) -%}
+<iframe class="gallery-video" src="https://www.youtube-nocookie.com/embed/{{ m.id | youtubeId }}" title="{{ m.titulo }}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+{%- endmacro -%}
+
+<a class="project-back" href="{{ cat.url }}">&larr; {{ cat.titulo }}</a>
+
+<div class="project-page">
+    <div class="project-description">
+        <h1>{{ title }}</h1>
+{%- for para in descripcion | paragraphs %}
+        <p>{{ para }}</p>
+{%- endfor %}
+{%- if creditos %}
+        <p class="project-credits">
+{%- for line in creditos | lines %}
+            {{ line }}{% if not loop.last %}<br>{% endif %}
+{%- endfor %}
+        </p>
+{%- endif %}
+    </div>
+
+    <div class="gallery{% if columnas == '2' or columnas == '3' %} gallery-{{ columnas }}-cols{% endif %}">
+{%- for m in galeria %}
+{%- if m.tipo == "imagen" %}
+        <img class="gallery-img" loading="lazy" decoding="async" src="{{ m.src | media }}" alt="{{ m.alt or (title + ' ' + loop.index) }}">
+{%- else %}
+{%- set wrapped = m.subtitulo or (m.distribucion and m.distribucion != "normal") %}
+{%- if wrapped %}
+        <div class="gallery-video-container"{% if m.distribucion == "completo" %} style="grid-column: 1 / -1;"{% elif m.distribucion == "angosto" %} style="max-width: 400px; width: 100%;"{% endif %}>
+{%- if m.subtitulo %}
+            <h3 class="video-subtitle">{{ m.subtitulo }}</h3>
+{%- endif %}
+            {% if m.tipo == "youtube" %}{{ youtubeTag(m) }}{% else %}{{ videoTag(m) }}{% endif %}
+        </div>
+{%- else %}
+        {% if m.tipo == "youtube" %}{{ youtubeTag(m) }}{% else %}{{ videoTag(m) }}{% endif %}
+{%- endif %}
+{%- endif %}
+{%- endfor %}
+    </div>
+</div>
+{%- if hasImages %}
+
+<div id="imageModal" class="modal">
+    <button class="close">&times;</button>
+    <img class="modal-content" id="modalImg" alt="">
+</div>
+{%- endif %}

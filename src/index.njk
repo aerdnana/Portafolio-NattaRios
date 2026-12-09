@@ -1,0 +1,28 @@
+---
+layout: layouts/base.njk
+permalink: /index.html
+activeNav: inicio
+pageTitle: Renatta Ríos — Portafolio
+pageDescription: Portafolio profesional de Renatta Ríos, diseñadora gráfica, fotógrafa y comunicadora audiovisual. Proyectos de dirección creativa, diseño editorial y video.
+scripts:
+  - /assets/js/home.min.js
+eleventyComputed:
+  preloadImage: "{{ inicio.hero[0].src if inicio.hero[0].tipo == 'imagen' else '' }}"
+  pageImage: "{{ site.logo }}"
+srOnlyTitle: Renatta Ríos — Portafolio
+---
+<div class="container" aria-hidden="true">
+{%- for m in inicio.hero %}
+{%- if m.tipo == "video" %}
+    <video class="hero-media{% if loop.first %} is-active{% endif %}" autoplay muted loop playsinline preload="metadata">
+        <source src="{{ m.src | media }}" type="video/mp4">
+    </video>
+{%- else %}
+    <img class="hero-media{% if loop.first %} is-active{% endif %}" src="{{ m.src | media }}" alt=""{% if loop.first %} fetchpriority="high"{% endif %} decoding="async">
+{%- endif %}
+{%- endfor %}
+</div>
+
+<div class="content-wrapper">
+    <img class="home-cat-logo" src="{{ inicio.logo | media }}" alt="{{ inicio.logo_alt }}">
+</div>

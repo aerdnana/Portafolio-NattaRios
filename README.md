@@ -9,9 +9,22 @@ Portafolio web de Renatta Ríos para mostrar proyectos de fotografía, visuales 
 
 ## Tecnologías
 
-- HTML
-- CSS
-- JavaScript
+- HTML, CSS y JavaScript
+- [Eleventy](https://www.11ty.dev/) (generador de sitio estático)
+- [Decap CMS](https://decapcms.org/) (administrador en `/admin/`)
+- GitHub Actions + GitHub Pages
+
+## Editar contenido
+
+Desde `/admin/` sin tocar código. Ver [docs/ADMIN.md](docs/ADMIN.md).
+
+## Desarrollo
+
+```
+npm install
+npm run dev     # http://localhost:8080
+npm run build   # genera _site/
+```
 
 ## Ver 
 

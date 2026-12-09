@@ -1,0 +1,29 @@
+---
+layout: layouts/base.njk
+permalink: /Info/index.html
+activeNav: info
+bodyClass: info-body
+pageTitle: Info — Renatta Ríos
+pageDescription: "Conoce más sobre Renatta Ríos: diseñadora gráfica, comunicadora audiovisual y fotógrafa basada en Lima, Perú."
+pageImage: /assets/img/webp/AUTORRETRATO/_PORTADA.webp
+srOnlyTitle: Info — Renatta Ríos
+---
+<main class="info-content">
+    <div class="info-container">
+        <div class="info-text">
+            {{ info.texto | md | safe }}
+        </div>
+    </div>
+</main>
+<footer class="social-links">
+{%- if info.instagram %}
+    <a href="{{ info.instagram }}" target="_blank" rel="noopener noreferrer">
+        <img loading="lazy" decoding="async" src="/assets/img/icons/ig (2).png" alt="Instagram">
+    </a>
+{%- endif %}
+{%- if info.correo %}
+    <a href="{{ ('mailto:' + info.correo) | obfuscate | safe }}">
+        <img loading="lazy" decoding="async" src="/assets/img/icons/correo (2).png" alt="Correo">
+    </a>
+{%- endif %}
+</footer>

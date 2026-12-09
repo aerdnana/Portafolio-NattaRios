@@ -1,0 +1,38 @@
+{
+  "hero": [
+    {
+      "tipo": "imagen",
+      "src": "/assets/img/webp/Inicio/08032026-dsc08350.webp"
+    },
+    {
+      "tipo": "imagen",
+      "src": "/assets/img/webp/Inicio/14052020-dsc-4730.webp"
+    },
+    {
+      "tipo": "imagen",
+      "src": "/assets/img/webp/Inicio/20092024-img0012-2.webp"
+    },
+    {
+      "tipo": "video",
+      "src": "/assets/img/webp/Inicio/Copia de CUANTO DE MI VISUAL.mp4"
+    },
+    {
+      "tipo": "imagen",
+      "src": "/assets/img/webp/Inicio/ogf-6279.webp"
+    },
+    {
+      "tipo": "video",
+      "src": "/assets/img/webp/Inicio/Copia de DIAS PERFECTOS VISUAL.mp4"
+    },
+    {
+      "tipo": "imagen",
+      "src": "/assets/img/webp/Inicio/dsc00482.webp"
+    },
+    {
+      "tipo": "imagen",
+      "src": "/assets/img/webp/Inicio/img-6655.webp"
+    }
+  ],
+  "logo": "/assets/img/logos/GATO BLANCO PNG.png",
+  "logo_alt": "Gato blanco"
+}
