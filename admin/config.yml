@@ -3,7 +3,7 @@ backend:
   name: github
   repo: aerdnana/Portafolio-NattaRios
   branch: main
-  # Dirección del servicio que permite iniciar sesión con GitHub (ver docs/ADMIN.md, paso 2).
+  # Dirección del servicio que permite iniciar sesión con GitHub (ver docs/ADMIN.md).
   # Es la URL del Cloudflare Worker (sveltia-cms-auth).
   base_url: https://sveltia-cms-auth.andrearoman437-d0b.workers.dev
   commit_messages:

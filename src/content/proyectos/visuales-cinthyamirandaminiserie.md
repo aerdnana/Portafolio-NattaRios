@@ -4,12 +4,12 @@ categoria: visuales
 orden: 5
 tipo: Promocional
 descripcion: Serie de videos hechos para promocionar el concierto “Pensando en ti” de Cinthya Miranda.
-portada: /assets/video/optimized/visuales/Cinthya Miranda Serie/CONCIERTO REEL.mp4
+portada: /assets/video/optimized/visuales/Cinthya Miranda Serie/pensando-en-ti-video-01.mp4
 ruta: visuales/CinthyaMirandaMiniserie
 columnas: auto
 galeria:
   - tipo: video
-    src: /assets/video/optimized/visuales/Cinthya Miranda Serie/CONCIERTO REEL.mp4
+    src: /assets/video/optimized/visuales/Cinthya Miranda Serie/pensando-en-ti-video-01.mp4
     modo: autoplay_controles
     subtitulo: concierto reel
     distribucion: angosto

@@ -4,12 +4,12 @@ categoria: visuales
 orden: 1
 tipo: Personal
 descripcion: Videolyric de la canción 100 de Dean Blunt
-portada: /assets/video/optimized/visuales/100 DEAN BLUNT LYRIC VID/Ríos Calderón, Renatta - 100 LYRIC VIDEO.mp4
+portada: /assets/video/optimized/visuales/100 DEAN BLUNT LYRIC VID/100-video-01.mp4
 ruta: visuales/100DeanBlunt
 columnas: auto
 galeria:
   - tipo: video
-    src: /assets/video/optimized/visuales/100 DEAN BLUNT LYRIC VID/Ríos Calderón, Renatta - 100 LYRIC VIDEO.mp4
+    src: /assets/video/optimized/visuales/100 DEAN BLUNT LYRIC VID/100-video-01.mp4
     modo: controles
 publicado: true
 seo:
