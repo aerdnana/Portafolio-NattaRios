@@ -4,8 +4,8 @@ backend:
   repo: aerdnana/Portafolio-NattaRios
   branch: main
   # Dirección del servicio que permite iniciar sesión con GitHub (ver docs/ADMIN.md, paso 2).
-  # Reemplaza este valor por la URL de tu Cloudflare Worker.
-  base_url: https://REEMPLAZAR.workers.dev
+  # Es la URL del Cloudflare Worker (sveltia-cms-auth).
+  base_url: https://sveltia-cms-auth.andrearoman437-d0b.workers.dev
   commit_messages:
     create: "Admin: nuevo {{collection}} «{{slug}}»"
     update: "Admin: actualiza {{collection}} «{{slug}}»"
