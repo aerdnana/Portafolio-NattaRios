@@ -2,15 +2,15 @@
   "hero": [
     {
       "tipo": "imagen",
-      "src": "/assets/img/webp/Inicio/08032026-dsc08350.webp"
+      "src": "/assets/img/webp/Inicio/inicio-01.webp"
     },
     {
       "tipo": "imagen",
-      "src": "/assets/img/webp/Inicio/14052020-dsc-4730.webp"
+      "src": "/assets/img/webp/Inicio/inicio-02.webp"
     },
     {
       "tipo": "imagen",
-      "src": "/assets/img/webp/Inicio/20092024-img0012-2.webp"
+      "src": "/assets/img/webp/Inicio/inicio-03.webp"
     },
     {
       "tipo": "video",
@@ -18,7 +18,7 @@
     },
     {
       "tipo": "imagen",
-      "src": "/assets/img/webp/Inicio/ogf-6279.webp"
+      "src": "/assets/img/webp/Inicio/inicio-04.webp"
     },
     {
       "tipo": "video",
@@ -26,11 +26,11 @@
     },
     {
       "tipo": "imagen",
-      "src": "/assets/img/webp/Inicio/dsc00482.webp"
+      "src": "/assets/img/webp/Inicio/inicio-05.webp"
     },
     {
       "tipo": "imagen",
-      "src": "/assets/img/webp/Inicio/img-6655.webp"
+      "src": "/assets/img/webp/Inicio/inicio-06.webp"
     }
   ],
   "logo": "/assets/img/logos/GATO BLANCO PNG.png",

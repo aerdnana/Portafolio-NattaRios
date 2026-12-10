@@ -10,60 +10,60 @@ creditos: |-
   Styling: Camila Miyauchi
   Hair y Makeup: Darién Pinto
   Talentos: Thays Román, Luisa Condori y Maria Lucía Vargas
-portada: /assets/img/webp/PERFORMANCE/_PORTADA.webp
+portada: /assets/img/webp/PERFORMANCE/performance-01.webp
 ruta: Performance
 columnas: auto
 galeria:
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/_PORTADA.webp
+    src: /assets/img/webp/PERFORMANCE/performance-01.webp
     alt: Performance portada
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/DSC00003.webp
+    src: /assets/img/webp/PERFORMANCE/performance-02.webp
     alt: Performance 1
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/DSC00258.webp
+    src: /assets/img/webp/PERFORMANCE/performance-03.webp
     alt: Performance 2
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/DSC00305.webp
+    src: /assets/img/webp/PERFORMANCE/performance-04.webp
     alt: Performance 3
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/DSC00417.webp
+    src: /assets/img/webp/PERFORMANCE/performance-05.webp
     alt: Performance 4
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/DSC00542.webp
+    src: /assets/img/webp/PERFORMANCE/performance-06.webp
     alt: Performance 5
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/DSC00696.webp
+    src: /assets/img/webp/PERFORMANCE/performance-07.webp
     alt: Performance 6
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/DSC00731.webp
+    src: /assets/img/webp/PERFORMANCE/performance-08.webp
     alt: Performance 7
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/DSC09023.webp
+    src: /assets/img/webp/PERFORMANCE/performance-09.webp
     alt: Performance 8
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/DSC09055.webp
+    src: /assets/img/webp/PERFORMANCE/performance-10.webp
     alt: Performance 9
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/DSC09154.webp
+    src: /assets/img/webp/PERFORMANCE/performance-11.webp
     alt: Performance 10
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/DSC09214.webp
+    src: /assets/img/webp/PERFORMANCE/performance-12.webp
     alt: Performance 11
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/DSC09302.webp
+    src: /assets/img/webp/PERFORMANCE/performance-13.webp
     alt: Performance 12
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/DSC09455.webp
+    src: /assets/img/webp/PERFORMANCE/performance-14.webp
     alt: Performance 13
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/DSC09767.webp
+    src: /assets/img/webp/PERFORMANCE/performance-15.webp
     alt: Performance 14
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/DSC09835.webp
+    src: /assets/img/webp/PERFORMANCE/performance-16.webp
     alt: Performance 15
   - tipo: imagen
-    src: /assets/img/webp/PERFORMANCE/DSC09974.webp
+    src: /assets/img/webp/PERFORMANCE/performance-17.webp
     alt: Performance 16
 publicado: true
 ---
