@@ -1,9 +1,10 @@
 ---
-title: Performance
+title: HEV
 categoria: fotografia
 orden: 2
 tipo: Personal
-descripcion: Proyecto fotográfico personal donde se explora la performatividad desde la aceptación, adoptándolo a una personalidad.
+descripcion: Proyecto fotográfico personal donde se explora la performatividad
+  desde la aceptación, adoptándolo a una personalidad.
 creditos: |-
   Dirección Creativa y Fotografía: Renatta Ríos
   Iluminación: Renato Soria
@@ -11,8 +12,6 @@ creditos: |-
   Hair y Makeup: Darién Pinto
   Talentos: Thays Román, Luisa Condori y Maria Lucía Vargas
 portada: /assets/img/webp/PERFORMANCE/performance-01.webp
-ruta: Performance
-columnas: auto
 galeria:
   - tipo: imagen
     src: /assets/img/webp/PERFORMANCE/performance-01.webp
@@ -65,5 +64,7 @@ galeria:
   - tipo: imagen
     src: /assets/img/webp/PERFORMANCE/performance-17.webp
     alt: Performance 16
+columnas: auto
 publicado: true
+ruta: Performance
 ---
