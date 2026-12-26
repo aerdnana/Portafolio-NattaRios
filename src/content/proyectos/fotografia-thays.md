@@ -3,12 +3,13 @@ title: Thays
 categoria: fotografia
 orden: 5
 tipo: Personal
-descripcion: |-
-  todo lo que consumes es parte
-  de ti y de lo que quieres llegar a ser.
-  lo falso es humano,
-  la irreverencia es diaria,
-  el color es aire y la ropa es piel.
+descripcion: Ejercicio de portafolio editorial
+creditos: |-
+  
+  Dirección y fotografía: Renatta Ríos
+  Modelo: Thays Román
+  Asist. de Fotografía: César Gutierrez
+  Styling: Camila Miyauchi
 portada: /assets/img/webp/THAYS/thays-01.webp
 galeria:
   - tipo: imagen
