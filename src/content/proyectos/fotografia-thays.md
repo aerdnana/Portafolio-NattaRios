@@ -2,11 +2,10 @@
 title: Thays
 categoria: fotografia
 orden: 5
-tipo: Ejercicio fotográfico
-descripcion: Ejercicio fotográfico editorial inspirado en campañas publicitarias de ropa de los 90s.
+tipo: Personal
+descripcion: Ejercicio fotográfico editorial inspirado en campañas publicitarias
+  de ropa de los 90s.
 portada: /assets/img/webp/THAYS/thays-01.webp
-ruta: Thays
-columnas: auto
 galeria:
   - tipo: imagen
     src: /assets/img/webp/THAYS/thays-01.webp
@@ -32,5 +31,7 @@ galeria:
   - tipo: imagen
     src: /assets/img/webp/THAYS/thays-08.webp
     alt: Thays shoot 7
+columnas: auto
 publicado: true
+ruta: Thays
 ---
