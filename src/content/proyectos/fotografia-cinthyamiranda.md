@@ -1,16 +1,15 @@
 ---
-title: Cinthya Miranda
+title: Pensando en ti
 categoria: fotografia
 orden: 6
 tipo: Sesión de fotos
-descripcion: Sesión de fotos a Cinthya Miranda para el concierto “Pensando en ti” (Octubre 2024).
+descripcion: Sesión de fotos a Cinthya Miranda para el concierto “Pensando en
+  ti” (Octubre 2024).
 creditos: |-
   Dirección Creativa y Fotografía: Renatta Ríos
   Iluminación: Renato Soria
   Hair, Makeup y Styling: Claudia Lopez
 portada: /assets/img/webp/CINTHYA MIRANDA SHOOT/cinthya-miranda-01.webp
-ruta: CinthyaMiranda
-columnas: auto
 galeria:
   - tipo: imagen
     src: /assets/img/webp/CINTHYA MIRANDA SHOOT/cinthya-miranda-01.webp
@@ -57,7 +56,9 @@ galeria:
   - tipo: imagen
     src: /assets/img/webp/CINTHYA MIRANDA SHOOT/cinthya-miranda-15.webp
     alt: Cinthya Miranda shoot 14
+columnas: auto
 publicado: true
+ruta: CinthyaMiranda
 seo:
   titulo: Cinthya Miranda
 ---
