@@ -1,5 +1,5 @@
 ---
-title: Cristina Luyo
+title: Adolescencia
 categoria: fotografia
 orden: 7
 tipo: Sesión de fotos
@@ -9,8 +9,6 @@ creditos: |-
   Iluminación: Renato Soria
   Asistencia: Lorena Galvez
 portada: /assets/img/webp/CRISTINA LUYO SHOOT/cristina-luyo-08.webp
-ruta: CristinaLuyo
-columnas: auto
 galeria:
   - tipo: imagen
     src: /assets/img/webp/CRISTINA LUYO SHOOT/cristina-luyo-01.webp
@@ -39,7 +37,9 @@ galeria:
   - tipo: imagen
     src: /assets/img/webp/CRISTINA LUYO SHOOT/cristina-luyo-09.webp
     alt: Cristina Luyo shoot 9
+columnas: auto
 publicado: true
+ruta: CristinaLuyo
 seo:
   titulo: Cristina Luyo
 ---
