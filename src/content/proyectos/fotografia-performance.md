@@ -11,7 +11,7 @@ creditos: |-
   Styling: Camila Miyauchi
   Hair y Makeup: Darién Pinto
   Talentos: Thays Román, Luisa Condori y Maria Lucía Vargas
-portada: /assets/img/webp/PERFORMANCE/performance-01.webp
+portada: /assets/img/uploads/dsc09055.jpg
 galeria:
   - tipo: imagen
     src: /assets/img/webp/PERFORMANCE/performance-01.webp
